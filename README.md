@@ -21,3 +21,18 @@ How the mechanism works (simplified, with example figures):
 - [Turbocharger](https://en.wikipedia.org/wiki/Turbocharger): turbine, shaft and compressor
 - [Garrett: how wastegates work](https://www.garrettmotion.com/knowledge-center-category/racing-and-performance/how-turbocharger-wastegates-work-internal-vs-external): the bypass valve and its pressure line
 - [Garrett: Turbo Tech 103](https://www.garrettmotion.com/wp-content/uploads/2019/10/GAM_Turbo-Tech-103_Expert-1.pdf): the flutter when the throttle shuts
+
+## What happens when your engine runs out of oil?
+
+3D engine model, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
+
+- [Engine Atlas](https://github.com/SampleSize1/Engine-Atlas) by SampleSize_1: recoloured, a connecting rod cut in two, and castings broken into pieces.
+
+Explosion images: [Unity Labs VFX flipbooks](https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks) (CC0). Explosion sounds from Freesound (CC0): [165808](https://freesound.org/s/165808/), [244394](https://freesound.org/s/244394/). Engine idle: a CC0 recording. One metal hit from [MusicRadar SampleRadar](https://www.musicradar.com/news/tech/free-music-samples-royalty-free-loops-hits-and-multis-to-download-sampleradar) (royalty-free). Other sounds were made for this video. Voice: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), a synthetic voice.
+
+How the mechanism works (simplified and dramatised):
+
+- [Engine Professional: bearing oil film](https://engineprofessional.com/articles/EPQ423_60-64.pdf)
+- [Connecting rod failure](https://en.wikipedia.org/wiki/Connecting_rod)
+- [Repsol: an engine without oil](https://lubricants.repsol.com/en/news/sintomas-motor-sin-aceite)
+
