@@ -11,3 +11,13 @@ How the mechanism works (simplified):
 
 - [US patent 5622327](https://patents.google.com/patent/US5622327): the ball sensor, pawl and lock bar
 - [US patent 7360795](https://patents.google.com/patent/US7360795): the belt giving a little to soften the load
+
+## Why doesn't a turbo blow the engine?
+
+The 3D model and sound effects were made for this video. Voice: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), a synthetic voice.
+
+How the mechanism works (simplified, with example figures):
+
+- [Turbocharger](https://en.wikipedia.org/wiki/Turbocharger): turbine, shaft and compressor
+- [Garrett: how wastegates work](https://www.garrettmotion.com/knowledge-center-category/racing-and-performance/how-turbocharger-wastegates-work-internal-vs-external): the bypass valve and its pressure line
+- [Garrett: Turbo Tech 103](https://www.garrettmotion.com/wp-content/uploads/2019/10/GAM_Turbo-Tech-103_Expert-1.pdf): the flutter when the throttle shuts
