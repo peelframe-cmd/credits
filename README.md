@@ -44,3 +44,11 @@ How the mechanism works (simplified and dramatised):
 - [3D Reference Organ for Skin, Male v1.3](https://lod.humanatlas.io/ref-organ/skin-male/v1.3) by Browne K and Schlehlein H, 2024, HuBMAP Human Reference Atlas: posed, new skin and hair.
 
 The other visuals and sounds were made for this video. Voice: a synthetic Gemini voice.
+
+## Two men sit on 22 tank shells
+
+3D model, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) and modified for this video:
+
+- [Tank](https://poly.pizza/m/7GG1xDtc8l) by Zsky: hull used and recoloured, made see-through, with a new turret, gun, wheels and fittings.
+
+The other visuals and sounds were made for this video.
