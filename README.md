@@ -36,3 +36,11 @@ How the mechanism works (simplified and dramatised):
 - [Connecting rod failure](https://en.wikipedia.org/wiki/Connecting_rod)
 - [Repsol: an engine without oil](https://lubricants.repsol.com/en/news/sintomas-motor-sin-aceite)
 
+## Heartburn at night? Check your sleeping side
+
+3D models, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
+
+- [Realistic Stomach](https://3d.nih.gov/entries/21124/1) by [Brain Diagno](https://sketchfab.com/Brain_Diagno), shared on NIH 3D by Johnson J (3DPX-021124): wall, folds, ring muscle, a longer food pipe and liquid added.
+- [3D Reference Organ for Skin, Male v1.3](https://lod.humanatlas.io/ref-organ/skin-male/v1.3) by Browne K and Schlehlein H, 2024, HuBMAP Human Reference Atlas: posed, new skin and hair.
+
+The other visuals and sounds were made for this video. Voice: a synthetic Gemini voice.
