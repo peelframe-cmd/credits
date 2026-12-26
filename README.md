@@ -68,3 +68,11 @@ The face uses [ICT-FaceKit](https://github.com/USC-ICT/ICT-FaceKit) (MIT licence
 - [Tank](https://poly.pizza/m/7GG1xDtc8l) by Zsky: hull used and recoloured, with a new turret, gun, wheels and fittings.
 
 The other visuals and sounds were made for this video.
+
+## Calf cramp at night? Here's what can help.
+
+3D model, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
+
+- [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/), © The Database Center for Life Science licensed under CC Attribution 4.0 International: right leg only, parts joined, muscles smoothed, moved and scaled, bent by our own code, with new materials.
+
+The other visuals were made for this video; the sounds are free recordings and sounds made for this video. Voice: a synthetic Gemini voice.
