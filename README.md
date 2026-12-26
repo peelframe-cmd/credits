@@ -60,3 +60,11 @@ The other visuals and sounds were made for this video.
 - [3D Reference Organ for Eye, Female, Left v1.3](https://lod.humanatlas.io/ref-organ/eye-female-left/v1.3) by Browne, Kristen, and Heidi Schlehlein, 2024, HuBMAP Human Reference Atlas: white and iris replaced.
 
 The face uses [ICT-FaceKit](https://github.com/USC-ICT/ICT-FaceKit) (MIT licence). The other visuals and sounds were made for this video. Voice: a synthetic Gemini voice.
+
+## You are a tank shell
+
+3D model, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) and modified for this video:
+
+- [Tank](https://poly.pizza/m/7GG1xDtc8l) by Zsky: hull used and recoloured, with a new turret, gun, wheels and fittings.
+
+The other visuals and sounds were made for this video.
