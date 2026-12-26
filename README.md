@@ -52,3 +52,11 @@ The other visuals and sounds were made for this video. Voice: a synthetic Gemini
 - [Tank](https://poly.pizza/m/7GG1xDtc8l) by Zsky: hull used and recoloured, made see-through, with a new turret, gun, wheels and fittings.
 
 The other visuals and sounds were made for this video.
+
+## Why your eyes burn after screen time
+
+3D model, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
+
+- [3D Reference Organ for Eye, Female, Left v1.3](https://lod.humanatlas.io/ref-organ/eye-female-left/v1.3) by Browne, Kristen, and Heidi Schlehlein, 2024, HuBMAP Human Reference Atlas: white and iris replaced.
+
+The face uses [ICT-FaceKit](https://github.com/USC-ICT/ICT-FaceKit) (MIT licence). The other visuals and sounds were made for this video. Voice: a synthetic Gemini voice.
