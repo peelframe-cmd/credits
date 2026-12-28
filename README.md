@@ -84,3 +84,12 @@ The other visuals were made for this video; the sounds are free recordings and s
 - [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/), © The Database Center for Life Science licensed under CC Attribution 4.0 International: smoothed, coloured, cut open, posed and animated; the nerves are our own.
 
 The other visuals were made for this video; the sounds are free (CC0) recordings and sounds made for this video. Voice: a synthetic Gemini voice.
+
+## Why do your ears ring after fireworks?
+
+3D models, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
+
+- [3D Reference Organ for Brain, Female v1.4](https://doi.org/10.48539/HBM674.NTLM.353) by Browne, Kristen, and Heidi Schlehlein, 2024, HuBMAP Human Reference Atlas: coloured, hearing area lit.
+- [3D Reference Organ for Skin, Male v1.3](https://lod.humanatlas.io/ref-organ/skin-male/v1.3) by Browne, Kristen, and Heidi Schlehlein, 2024, HuBMAP Human Reference Atlas: drawn in to a child's build, with new hair and clothes.
+
+The ear and headphone models (CC0) are from Grab3D. The other visuals were made for this video; the sounds are free (CC0) recordings and sounds made for this video. Voice: a synthetic Gemini voice.
