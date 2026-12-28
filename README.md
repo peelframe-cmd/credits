@@ -76,3 +76,11 @@ The other visuals and sounds were made for this video.
 - [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/), © The Database Center for Life Science licensed under CC Attribution 4.0 International: right leg only, parts joined, muscles smoothed, moved and scaled, bent by our own code, with new materials.
 
 The other visuals were made for this video; the sounds are free recordings and sounds made for this video. Voice: a synthetic Gemini voice.
+
+## Why does pain shoot down one leg?
+
+3D model, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
+
+- [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/), © The Database Center for Life Science licensed under CC Attribution 4.0 International: smoothed, coloured, cut open, posed and animated; the nerves are our own.
+
+The other visuals were made for this video; the sounds are free (CC0) recordings and sounds made for this video. Voice: a synthetic Gemini voice.
