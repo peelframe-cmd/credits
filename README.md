@@ -93,3 +93,12 @@ The other visuals were made for this video; the sounds are free (CC0) recordings
 - [3D Reference Organ for Skin, Male v1.3](https://lod.humanatlas.io/ref-organ/skin-male/v1.3) by Browne, Kristen, and Heidi Schlehlein, 2024, HuBMAP Human Reference Atlas: drawn in to a child's build, with new hair and clothes.
 
 The ear and headphone models (CC0) are from Grab3D. The other visuals were made for this video; the sounds are free (CC0) recordings and sounds made for this video. Voice: a synthetic Gemini voice.
+
+## You are a flak shell
+
+Sound effects, trimmed, filtered and layered for this video; no endorsement implied:
+
+- [b17.wav](https://freesound.org/people/relwin/sounds/391515/) by relwin, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [B17-140913_Z3.WAV](https://freesound.org/people/ID_23/sounds/200435/) by ID_23, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Spitfire and B-17 Taxi by](https://freesound.org/people/Fight2FlyPhoto/sounds/142897/) by Fight2FlyPhoto, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- [A-1H Skyraider and P-47D Thunderbolt Flyby](https://freesound.org/people/Fight2FlyPhoto/sounds/143564/) by Fight2FlyPhoto, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
