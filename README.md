@@ -1,5 +1,7 @@
 # Credits and sources
 
+[YouTube comment privacy notice and deletion requests](youtube-comments-privacy.md)
+
 ## How a seatbelt locks in a crash
 
 3D models, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and modified for this video:
